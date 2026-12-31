@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.svg" alt="ShikshaSetu: school attendance that works offline" width="100%"></p>
+<p align="center"><img src="docs/banner.svg" alt="Green punched card for ShikshaSetu: school attendance that works offline" width="640"></p>
 
 <p align="center">
   <a href="https://shikshasetu-swart.vercel.app">Live demo</a> |
